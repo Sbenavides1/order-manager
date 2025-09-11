@@ -17,5 +17,7 @@ inventory.forEach(obj => console.log(`${obj.sku}\t|\t${obj.name}`))
 inventory.push({sku: "SKU-0005", name: "HATS", price: 20.00, stock: 30});
 console.log(inventory);
 
-// Updating stock of an existing product
+
+
+
 
